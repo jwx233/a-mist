@@ -1,7 +1,7 @@
 {
   "version": 2,
   "rewrites": [
-    { "source": "/nectar/network/:table/:action", "destination": "/api/db/index" },
+    { "source": "/api/ai-key/:table/:action", "destination": "/api/db/index" },
     { "source": "/api/file/:action", "destination": "/api/file/index" },
     { "source": "/hello", "destination": "/api/hello/index" }
   ]
